@@ -10,6 +10,6 @@
     "build": "mordoc build"
   },
   "dependencies": {
-    "mordoc": "^1.9.1"
+    "mordoc": "^2.3.0"
   }
 }
